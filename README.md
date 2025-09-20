@@ -1,6 +1,6 @@
 <!-- Your Name and Headshot -->
 <p align="center">
-  <img src="[https://via.placeholder.com/150](https://www.dropbox.com/scl/fo/wotfdwhzy496i9guq75nl/APmGgQTvcye2n8LWEq0knJU?rlkey=t9bbqhprywd6pe8pqe032xwzo&dl=0)" alt="Your headshot" width="150" style="border-radius:50%">
+  <img src="[[)](https://github.com/balloontwister)" alt="Your headshot" width="150" style="border-radius:50%">
 </p>
 
 <h1 align="center">Hi, I'm Todd 👋</h1>
