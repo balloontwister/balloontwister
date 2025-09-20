@@ -1,18 +1,16 @@
 <!-- Your Name and Headshot -->
-<p align="center">
   <img src="https://raw.githubusercontent.com/balloontwister/balloontwister/refs/heads/main/todd-caricature-minimalist.png" 
-       alt="Todd caricature" width="150" style="border-radius:50%">
-</p>
+       alt="Todd caricature" width="150" style="border-radius:50%" align="left">
 
 <h1 align="center">Hi, I'm Todd 👋</h1>
-
----
 
 ### 👨‍💻 About Me
 - 💼 Currently working on: a few coding projects
 - 📚 Learning: github!
 - 🌍 Location: Brooklyn, NY
 - ✨ Interests: balloon art, technology, people
+
+
 
 ---
 
