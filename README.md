@@ -1,6 +1,7 @@
 <!-- Your Name and Headshot -->
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/5925660?v=4" alt="Your headshot" width="150" style="border-radius:50%">
+  <img src="https://raw.githubusercontent.com/balloontwister/balloontwister/refs/heads/main/todd-caricature-minimalist.png" 
+       alt="Todd caricature" width="150" style="border-radius:50%">
 </p>
 
 <h1 align="center">Hi, I'm Todd 👋</h1>
