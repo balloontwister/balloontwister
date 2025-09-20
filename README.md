@@ -1,6 +1,6 @@
 <!-- Your Name and Headshot -->
 <p align="center">
-  <img src="[[)](https://github.com/balloontwister.png)" alt="Your headshot" width="150" style="border-radius:50%">
+  <img src="[[)]([https://github.com/balloontwister.png](https://avatars.githubusercontent.com/u/5925660))" alt="Your headshot" width="150" style="border-radius:50%">
 </p>
 
 <h1 align="center">Hi, I'm Todd 👋</h1>
