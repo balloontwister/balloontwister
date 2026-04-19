@@ -19,7 +19,7 @@ Here are a few things I’ve been working on:
 
 - [Pikakard](https://pikakard.com) – Pikakard is a free app for shuffling, dealing, and learning Tarot and Playing cards
 - [Twist & Tally](https://apps.apple.com/us/app/twist-tally/id6758424040) – Twist & Tally is a free iOS app for quickly tabulating contest scores
-- [MAnagerSal](https://managersal.com) – Updates to ManagerSal.com, the best booking system for freelancers
+- [ManagerSal](https://managersal.com) – Updates to ManagerSal.com, the best booking system for freelancers
 
 ---
 
