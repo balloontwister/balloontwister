@@ -17,9 +17,9 @@
 ### 🔭 Projects
 Here are a few things I’ve been working on:
 
-- [Project 1](link-to-repo) – short one-line description
-- [Project 2](link-to-repo) – short one-line description
-- [Project 3](link-to-repo) – short one-line description
+- [Project 1](https://pikakard.com) – Pikakard, an app for shuffling, dealing, and learning Tarot and Playing cards
+- [Project 2](link-to-repo) – Twist & Tally, an iOS app for quickly tabulating contest scores
+- [Project 3](link-to-repo) – tba
 
 ---
 
