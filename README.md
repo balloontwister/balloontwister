@@ -18,8 +18,8 @@
 Here are a few things I’ve been working on:
 
 - [Project 1](https://pikakard.com) – Pikakard, an app for shuffling, dealing, and learning Tarot and Playing cards
-- [Project 2](link-to-repo) – Twist & Tally, an iOS app for quickly tabulating contest scores
-- [Project 3](link-to-repo) – tba
+- [Project 2](https://apps.apple.com/us/app/twist-tally/id6758424040)) – Twist & Tally, an iOS app for quickly tabulating contest scores
+- [Project 3](https://managersal.com) – Updates to ManagerSal.com, the best booking system for freelancers
 
 ---
 
